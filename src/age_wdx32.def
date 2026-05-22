@@ -1,0 +1,7 @@
+EXPORTS
+    ContentGetSupportedField=_ContentGetSupportedField@16
+    ContentGetValue=_ContentGetValue@24
+    ContentGetValueW=_ContentGetValueW@24
+    ContentGetDefaultSortOrder=_ContentGetDefaultSortOrder@4
+    ContentSendStateInformation=_ContentSendStateInformation@8
+    ContentSendStateInformationW=_ContentSendStateInformationW@8

@@ -1,0 +1,16 @@
+dist/
+*.obj
+*.exp
+*.lib
+*.exe
+*.dll
+*.wdx
+*.wdx64
+*.pdb
+*.ilk
+*.zip
+.vs/
+Debug/
+Release/
+x64/
+x86/

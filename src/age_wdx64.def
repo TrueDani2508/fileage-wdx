@@ -1,0 +1,7 @@
+EXPORTS
+    ContentGetSupportedField
+    ContentGetValue
+    ContentGetValueW
+    ContentGetDefaultSortOrder
+    ContentSendStateInformation
+    ContentSendStateInformationW
